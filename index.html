@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="name">John Benedict R. Villanueva</h1>
+      <p class="bio">
+        My hobbies are watching TV and playing video games. I also like reading
+        books and biking.
+      </p>
+
+      <!-- NEW TEXT ADDED -->
+      <p class="new">This text was added on the second branch!</p>
+
+      <button id="btn">Click Me!</button>
+      <p id="message"></p>
+    </div>
+
+    <!-- NEW SCRIPT ADDED -->
+    <script>
+      document.getElementById("btn").addEventListener("click", () => {
+        document.getElementById("message").textContent =
+          "Button clicked on the second branch!";
+      });
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
